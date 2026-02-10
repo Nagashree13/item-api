@@ -1,0 +1,4 @@
+com/example/itemapi/model/Item.class
+com/example/itemapi/ItemApiApplication.class
+com/example/itemapi/controller/ItemController.class
+com/example/itemapi/service/ItemService.class
